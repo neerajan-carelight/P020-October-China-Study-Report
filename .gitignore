@@ -1,0 +1,11 @@
+data/
+*.mat
+*.csv
+*.xlsx
+*.xls
+*.m
+*.py
+*.slx
+*.c
+*.h
+~$*
